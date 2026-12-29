@@ -5,6 +5,7 @@
 ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%2F11-0078D6)
 ![依赖](https://img.shields.io/badge/%E4%BE%9D%E8%B5%96-%E9%9B%B6-brightgreen)
 ![语言](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-PowerShell%205.1-4E5180)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 一个零安装、零依赖的 Windows 桌面小工具，用来管理 [CNB](https://cnb.cool) 的云原生开发环境：看一眼当前有哪些环境在跑、一键启动 / 停止 / 删除、复制 SSH 地址、自动拉起本地 IDE 远程连接，顺便把额度也盯在状态栏里。只用到 Windows 自带的 PowerShell 5.1 + .NET（WinForms），不需要装 Node、Python、浏览器或任何命令行工具。
 
